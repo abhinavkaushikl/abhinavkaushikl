@@ -8,11 +8,11 @@
   <a href="https://github.com/abhinavkaushikl/Data_scientist_Workflows"><img src="assets/cards/card-Data_scientist_Workflows.svg" width="49%" alt="Data_scientist_Workflows"></a>
   <a href="https://github.com/abhinavkaushikl/Agent_eval_harness_engine"><img src="assets/cards/card-Agent_eval_harness_engine.svg" width="49%" alt="Agent_eval_harness_engine"></a>
   <a href="https://github.com/abhinavkaushikl/vulnearability_security_agents"><img src="assets/cards/card-vulnearability_security_agents.svg" width="49%" alt="vulnearability_security_agents"></a>
-  <a href="https://github.com/abhinavkaushikl/JPMorganFraudML"><img src="assets/cards/card-JPMorganFraudML.svg" width="49%" alt="JPMorganFraudML"></a>
+  <a href="https://github.com/abhinavkaushikl/Crowdstalking_agents"><img src="assets/cards/card-Crowdstalking_agents.svg" width="49%" alt="Crowdstalking_agents"></a>
   <a href="https://github.com/abhinavkaushikl/Thinking_tree_Portal-"><img src="assets/cards/card-Thinking_tree_Portal-.svg" width="49%" alt="Thinking_tree_Portal-"></a>
   <a href="https://github.com/abhinavkaushikl/RFP_agents"><img src="assets/cards/card-RFP_agents.svg" width="49%" alt="RFP_agents"></a>
   <a href="https://github.com/abhinavkaushikl/Servicenow_ticketing_tool"><img src="assets/cards/card-Servicenow_ticketing_tool.svg" width="49%" alt="Servicenow_ticketing_tool"></a>
-  <a href="https://github.com/abhinavkaushikl/Crowdstalking_agents"><img src="assets/cards/card-Crowdstalking_agents.svg" width="49%" alt="Crowdstalking_agents"></a>
+  <a href="https://github.com/abhinavkaushikl/JPMorganFraudML"><img src="assets/cards/card-JPMorganFraudML.svg" width="49%" alt="JPMorganFraudML"></a>
 </p>
 
 <details>
