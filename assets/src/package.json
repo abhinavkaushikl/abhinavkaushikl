@@ -1,0 +1,8 @@
+{
+  "name": "profile-banner",
+  "private": true,
+  "dependencies": {
+    "@fontsource/unbounded": "^5.1.0",
+    "@fontsource/red-hat-mono": "^5.1.0"
+  }
+}
