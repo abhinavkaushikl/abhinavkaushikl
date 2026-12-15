@@ -15,7 +15,7 @@ CARDS = [
     ("Thinking_tree_Portal-", "#6fe3d6", "An AI teaching-assistant API that builds structured courses on any topic at three levels (FastAPI, LangGraph, Groq, Redis)."),
     ("RFP_agents", "#7b8cff", "Supervisor-routed agents for RFP work, split across fast, frontier and retrieval tiers."),
     ("Servicenow_ticketing_tool", "#35c782", "An ITSM SLA-breach feature pipeline over 50,000 tickets, 20% of which breached."),
-    ("evalforge", "#ff8fab", "Turns production-style LLM conversation logs into versioned evaluation datasets: PII redaction, clustering, local-LLM labelling and a human review queue. Runs fully local on Ollama and Postgres."),
+    ("Crowdstalking_agents", "#0a84ff", "A map-based crowd-monitoring platform: simulate a city's live population, detect panic from the telemetry with plain statistics, and respond with an agent pipeline whose every outward action is mocked."),
 ]
 W, H, PAD = 480, 150, 22
 MAXW = W - 2 * PAD

@@ -12,13 +12,12 @@
   <a href="https://github.com/abhinavkaushikl/Thinking_tree_Portal-"><img src="assets/cards/card-Thinking_tree_Portal-.svg" width="49%" alt="Thinking_tree_Portal-"></a>
   <a href="https://github.com/abhinavkaushikl/RFP_agents"><img src="assets/cards/card-RFP_agents.svg" width="49%" alt="RFP_agents"></a>
   <a href="https://github.com/abhinavkaushikl/Servicenow_ticketing_tool"><img src="assets/cards/card-Servicenow_ticketing_tool.svg" width="49%" alt="Servicenow_ticketing_tool"></a>
-  <a href="https://github.com/abhinavkaushikl/evalforge"><img src="assets/cards/card-evalforge.svg" width="49%" alt="evalforge"></a>
+  <a href="https://github.com/abhinavkaushikl/Crowdstalking_agents"><img src="assets/cards/card-Crowdstalking_agents.svg" width="49%" alt="Crowdstalking_agents"></a>
 </p>
 
 <details>
 <summary><b>More public repositories</b></summary>
 
-[Crowdstalking_agents](https://github.com/abhinavkaushikl/Crowdstalking_agents) ·
 [LLM_inferencing](https://github.com/abhinavkaushikl/LLM_inferencing) ·
 [Finetuning_GPT2](https://github.com/abhinavkaushikl/Finetuning_GPT2) ·
 [Finetuning_GPT2_available](https://github.com/abhinavkaushikl/Finetuning_GPT2_available) ·
