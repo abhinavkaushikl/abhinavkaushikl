@@ -1,95 +1,21 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Abhinav Kaushik: agent pipelines, ML systems and evaluation tooling" src="assets/banner-dark.svg">
-  </picture>
+  <img src="assets/banner-dark.svg" alt="Abhinav Kaushik: agent pipelines, ML systems and evaluation tooling" width="100%">
 </p>
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Agent_eval_harness_engine](https://github.com/abhinavkaushikl/Agent_eval_harness_engine)**
-
-EvalLoop, an autonomous evaluation harness. It picks techniques from a registry of 73 and reports only what the evidence supports.
-
-</td>
-<td width="50%" valign="top">
-
-**[Data_scientist_Workflows](https://github.com/abhinavkaushikl/Data_scientist_Workflows)**
-
-A Claude Code plugin marketplace that takes a client's vague problem through screening, formulation, data connection and modelling.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[vulnearability_security_agents](https://github.com/abhinavkaushikl/vulnearability_security_agents)**
-
-Website security and performance assessment driven by a 144-control rule pack, with honest coverage: 25 controls are fully automatable.
-
-</td>
-<td width="50%" valign="top">
-
-**[JPMorganFraudML](https://github.com/abhinavkaushikl/JPMorganFraudML)**
-
-Bank-transaction fraud detection on 200,000 rows. RandomForest reaches 0.9959 ROC-AUC, plus a RAG explainer for flagged cases.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Thinking_tree_Portal-](https://github.com/abhinavkaushikl/Thinking_tree_Portal-)**
-
-An AI teaching-assistant API that builds structured courses on any topic at three levels (FastAPI, LangGraph, Groq, Redis).
-
-</td>
-<td width="50%" valign="top">
-
-**[RFP_agents](https://github.com/abhinavkaushikl/RFP_agents)**
-
-Supervisor-routed agents for RFP work, split across fast, frontier and retrieval tiers.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Servicenow_ticketing_tool](https://github.com/abhinavkaushikl/Servicenow_ticketing_tool)**
-
-An ITSM SLA-breach feature pipeline over 50,000 tickets, 20% of which breached.
-
-</td>
-<td width="50%" valign="top">
-
-**[evalforge](https://github.com/abhinavkaushikl/evalforge)**
-
-Turns production-style LLM conversation logs into versioned evaluation datasets: PII redaction, clustering, local-LLM labelling and a human review queue. Runs fully local on Ollama and Postgres.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[ATS_resume_automation](https://github.com/abhinavkaushikl/ATS_resume_automation)**
-
-Paste a job description, get a tailored resume and cover letter as PDF and LaTeX. The model only proposes additions and never rewrites your base resume.
-
-</td>
-<td width="50%" valign="top">
-
-**[finetuning_implementaion](https://github.com/abhinavkaushikl/finetuning_implementaion)**
-
-Notebooks on fine-tuning LLMs (Phi-2, TinyLlama) with PEFT, LoRA and QLoRA.
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/abhinavkaushikl/Agent_eval_harness_engine"><img src="assets/cards/card-Agent_eval_harness_engine.svg" width="49%" alt="Agent_eval_harness_engine"></a>
+  <a href="https://github.com/abhinavkaushikl/Data_scientist_Workflows"><img src="assets/cards/card-Data_scientist_Workflows.svg" width="49%" alt="Data_scientist_Workflows"></a>
+  <a href="https://github.com/abhinavkaushikl/vulnearability_security_agents"><img src="assets/cards/card-vulnearability_security_agents.svg" width="49%" alt="vulnearability_security_agents"></a>
+  <a href="https://github.com/abhinavkaushikl/JPMorganFraudML"><img src="assets/cards/card-JPMorganFraudML.svg" width="49%" alt="JPMorganFraudML"></a>
+  <a href="https://github.com/abhinavkaushikl/Thinking_tree_Portal-"><img src="assets/cards/card-Thinking_tree_Portal-.svg" width="49%" alt="Thinking_tree_Portal-"></a>
+  <a href="https://github.com/abhinavkaushikl/RFP_agents"><img src="assets/cards/card-RFP_agents.svg" width="49%" alt="RFP_agents"></a>
+  <a href="https://github.com/abhinavkaushikl/Servicenow_ticketing_tool"><img src="assets/cards/card-Servicenow_ticketing_tool.svg" width="49%" alt="Servicenow_ticketing_tool"></a>
+  <a href="https://github.com/abhinavkaushikl/evalforge"><img src="assets/cards/card-evalforge.svg" width="49%" alt="evalforge"></a>
+  <a href="https://github.com/abhinavkaushikl/ATS_resume_automation"><img src="assets/cards/card-ATS_resume_automation.svg" width="49%" alt="ATS_resume_automation"></a>
+  <a href="https://github.com/abhinavkaushikl/finetuning_implementaion"><img src="assets/cards/card-finetuning_implementaion.svg" width="49%" alt="finetuning_implementaion"></a>
+</p>
 
 <details>
 <summary><b>More public repositories</b></summary>
