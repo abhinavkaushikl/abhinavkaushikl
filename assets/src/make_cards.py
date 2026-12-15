@@ -16,8 +16,6 @@ CARDS = [
     ("RFP_agents", "#7b8cff", "Supervisor-routed agents for RFP work, split across fast, frontier and retrieval tiers."),
     ("Servicenow_ticketing_tool", "#35c782", "An ITSM SLA-breach feature pipeline over 50,000 tickets, 20% of which breached."),
     ("evalforge", "#ff8fab", "Turns production-style LLM conversation logs into versioned evaluation datasets: PII redaction, clustering, local-LLM labelling and a human review queue. Runs fully local on Ollama and Postgres."),
-    ("ATS_resume_automation", "#b8f27b", "Paste a job description, get a tailored resume and cover letter as PDF and LaTeX. The model only proposes additions and never rewrites your base resume."),
-    ("finetuning_implementaion", "#ffd479", "Notebooks on fine-tuning LLMs (Phi-2, TinyLlama) with PEFT, LoRA and QLoRA."),
 ]
 W, H, PAD = 480, 150, 22
 MAXW = W - 2 * PAD

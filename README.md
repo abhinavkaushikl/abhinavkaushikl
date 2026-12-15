@@ -13,8 +13,6 @@
   <a href="https://github.com/abhinavkaushikl/RFP_agents"><img src="assets/cards/card-RFP_agents.svg" width="49%" alt="RFP_agents"></a>
   <a href="https://github.com/abhinavkaushikl/Servicenow_ticketing_tool"><img src="assets/cards/card-Servicenow_ticketing_tool.svg" width="49%" alt="Servicenow_ticketing_tool"></a>
   <a href="https://github.com/abhinavkaushikl/evalforge"><img src="assets/cards/card-evalforge.svg" width="49%" alt="evalforge"></a>
-  <a href="https://github.com/abhinavkaushikl/ATS_resume_automation"><img src="assets/cards/card-ATS_resume_automation.svg" width="49%" alt="ATS_resume_automation"></a>
-  <a href="https://github.com/abhinavkaushikl/finetuning_implementaion"><img src="assets/cards/card-finetuning_implementaion.svg" width="49%" alt="finetuning_implementaion"></a>
 </p>
 
 <details>
